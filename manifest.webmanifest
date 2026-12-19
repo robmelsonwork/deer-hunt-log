@@ -1,0 +1,17 @@
+{
+  "name": "Hunt Log",
+  "short_name": "Hunt Log",
+  "description": "Hunt Log by Tradition Bound Outdoors. Log hunting sits, trail cam sightings and harvests. Works with no signal.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#22361f",
+  "theme_color": "#22361f",
+  "icons": [
+    {"src": "icons/tb-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/tb-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/tb-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
